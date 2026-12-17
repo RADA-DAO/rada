@@ -46,7 +46,7 @@
     "prettier": "3.9.10",
     "typescript": "5.9.3",
     "typescript-eslint": "8.71.2",
-    "vite": "7.3.7"
+    "vite": "7.3.8"
   },
   "overrides": {
     "katex": "0.18.2"
